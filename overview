@@ -1,0 +1,144 @@
+Agentic AI refers to AI systems that can act as an autonomous agent: they can understand a goal, plan steps, use tools, make decisions, and execute actions to achieve that goal with limited human intervention.
+
+A normal AI model mainly answers questions. An agentic AI system can take actions.
+
+Traditional AI vs Agentic AI
+Traditional AI	                  Agentic AI
+Responds to prompts	              Works toward goals
+Mostly one-step interaction	      Multi-step reasoning and execution
+Does not usually use tools	      Can call APIs, databases, software tools
+Waits for user instructions	      Can proactively perform tasks
+Example: "Explain this code"	    Example: "Find the bug, fix it, test it, and create a pull request"
+
+Agentic AI Architecture
+             User Goal
+                │
+                ▼
+          AI Agent
+                │
+     ┌──────────┼──────────┐
+     ▼          ▼          ▼
+  Planning   Memory     Reasoning
+     │          │          │
+     └──────────┼──────────┘
+                │
+                ▼
+            Tool Usage
+                │
+     ┌──────────┼──────────┐
+     ▼          ▼          ▼
+  APIs      Database    Applications
+                │
+                ▼
+             Action
+
+
+Main Components of an AI Agent
+1. Goal Understanding
+
+The agent understands what needs to be achieved.
+
+Example:
+
+"Plan my business trip to London."
+
+The agent identifies:
+
+Destination
+Dates
+Budget
+Preferences
+
+2. Planning
+
+The agent breaks a large goal into smaller tasks.
+
+Example:
+
+Goal:
+
+"Create a marketing campaign"
+
+Plan:
+
+1. Research competitors
+2. Identify target audience
+3. Create campaign ideas
+4. Generate content
+5. Schedule publishing
+6. Analyze results
+
+
+3. Reasoning / Decision Making
+
+The agent decides the next action based on results.
+
+Example:
+
+If flight price < $500:
+    book flight
+Else:
+    search alternative dates
+
+4. Tool Usage
+
+Agents can use external tools.
+
+Examples:
+
+Search engines
+Databases
+APIs
+Code execution
+Email systems
+CRM systems
+
+Example:
+
+User:
+
+"Find customers who haven't paid invoices."
+
+Agent:
+
+Connects to accounting software.
+Queries unpaid invoices.
+Sends reminders.
+
+5. Memory
+
+Agents can remember information.
+
+Types:
+
+Short-term memory
+
+Current conversation context.
+
+Long-term memory
+
+User preferences.
+Past tasks.
+Business rules.
+
+Example:
+
+"Use my usual flight preferences."
+
+The agent remembers:
+
+Window seat
+Economy class
+Morning flights
+
+
+
+
+
+
+
+
+
+
+
+
